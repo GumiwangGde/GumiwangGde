@@ -14,10 +14,6 @@
 
 ---
 
-### About Me
-
-I'm a Software Engineer focused on building reliable backend services, headless/custom CMS solutions, and cross-platform mobile apps.
-
 ### Tech Stack
 
 <p>
