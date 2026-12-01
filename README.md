@@ -18,13 +18,6 @@
 
 I'm a Software Engineer focused on building reliable backend services, headless/custom CMS solutions, and cross-platform mobile apps.
 
-- ⚙️ **Backend**: Go, .NET / C#, Node.js, Laravel
-- 🧩 **CMS & Web**: Strapi, WordPress, Astro
-- 📱 **Mobile**: Flutter & Dart
-- 🗄️ **Data & Infra**: PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, Docker
-
----
-
 ### Tech Stack
 
 <p>
@@ -38,10 +31,3 @@ I'm a Software Engineer focused on building reliable backend services, headless/
 </p>
 
 ---
-
-### GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=GumiwangGde&show_icons=true&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=94a3b8&icon_color=38bdf8&bg_color=0f172a" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=GumiwangGde&layout=compact&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=94a3b8&bg_color=0f172a" alt="Top Languages" height="165" />
-</div>
